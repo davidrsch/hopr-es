@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - projectlogo.png
 
 book:
   title: "Programación práctica con R"
@@ -9,7 +11,15 @@ book:
   description: |
     Traducción al español de "Hands-On Programming with R" de Garrett Grolemund.
     Aprende a programar en R construyendo proyectos prácticos y divertidos desde cero.
-  open-graph: true
+  image: projectlogo.png
+  image-alt: "Logotipo en español de Hands-On Programming with R."
+  open-graph:
+    image: projectlogo.png
+    image-alt: "Logotipo en español de Hands-On Programming with R."
+  twitter-card:
+    card-style: summary_large_image
+    image: projectlogo.png
+    image-alt: "Logotipo en español de Hands-On Programming with R."
 
   page-footer:
     left: |
