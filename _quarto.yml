@@ -71,6 +71,7 @@ lang: es
 
 format:
   html:
+    canonical-url: true
     theme:
       - cosmo
       - hopr.scss
